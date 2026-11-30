@@ -476,10 +476,76 @@ def renta_3():
         ("Presupuesto real", "Hacé los números con un cómputo por rubro, no con estimaciones.")], F_RENTA, y=360, step=230)
 
 
+# ---------------- Post: pago a constructoras (novedades 2/12) ----------------
+
+def icon_resume_house(cx, cy):
+    """Ícono lineal original: casa en obra con símbolo de reanudar."""
+    o = [f'<g transform="translate({cx},{cy})" fill="none" stroke-linecap="round" stroke-linejoin="round">']
+    o.append(f'<path d="M-200,0 L0,-150 L200,0" stroke="{INK}" stroke-width="4"/>')
+    o.append(f'<path d="M-160,-30 V190 H160 V-30" stroke="{INK}" stroke-width="3"/>')
+    for i in range(5):
+        y = 150 - i * 40
+        w = 320 - i * 30
+        o.append(f'<line x1="-160" y1="{y}" x2="{-160 + w}" y2="{y}" stroke="{RULE}" stroke-width="3"/>')
+    o.append(f'<line x1="-260" y1="190" x2="260" y2="190" stroke="{MUTED}" stroke-width="2"/>')
+    o.append(f'<circle cx="190" cy="-90" r="62" fill="{BG}" stroke="{ORANGE}" stroke-width="4"/>')
+    o.append(f'<path d="M172,-118 L218,-90 L172,-62 Z" fill="{ORANGE}" stroke="{ORANGE}" stroke-width="3"/>')
+    o.append('</g>')
+    return "\n".join(o)
+
+
+SRC_PAGO = "Fuentes: La Nación (26/11/2026) y ABC Color (27/11/2026)"
+
+
+def pago_1():
+    o = [header(1, 3, "NOVEDADES DEL SECTOR"),
+         icon_resume_house(540, 520),
+         T(72, 860, "GOBIERNO · CAPACO · NOVIEMBRE 2026", 18, 600, ORANGE, ls=5),
+         T(66, 970, "Se destraba el pago", 88, 300, INK),
+         T(66, 1066, "a las constructoras", 88, 300, INK),
+         T(72, 1126, "Qué se anunció y qué significa para tu obra", 26, 400, MUTED),
+         source(SRC_PAGO),
+         footer("y planificá tu obra con números claros")]
+    return doc("\n".join(o))
+
+
+def pago_2():
+    o = [header(2, 3, "LOS DATOS"), T(66, 220, "Lo que se anunció", 56, 300, INK)]
+    stats = [("Hasta US$ 300 M", "para pagar a las constructoras antes de fin de año"),
+             ("≈ US$ 70 M", "intereses por mora que quedan para resolver aparte")]
+    y = 340
+    for v, lab in stats:
+        o.append(T(72, y + 60, v, 88, 300, ORANGE))
+        o.append(T(72, y + 104, lab.upper(), 16, 600, MUTED, ls=2))
+        y += 190
+    y += 10
+    o.append(f'<line x1="72" y1="{y}" x2="{W-72}" y2="{y}" stroke="{RULE}" stroke-width="1"/>')
+    y += 60
+    for t in ["Una parte sale del Tesoro y otra de un préstamo que todavía necesita aprobación del Congreso.",
+              "Capaco y Cavialpa esperan que el pago llegue antes de fin de año, por los compromisos con trabajadores y proveedores."]:
+        o.append(T(72, y, "—", 26, 400, ORANGE))
+        s, y = para(116, y, t, 28, 860)
+        o.append(s)
+        y += 26
+    o.append(source(SRC_PAGO))
+    o.append(footer("y te contamos cómo arrancar tu obra"))
+    return doc("\n".join(o))
+
+
+def pago_3():
+    return _tips(3, "PARA TU OBRA", "Si la obra se reactiva", [
+        ("Reservá tu cuadrilla", "Con más obras en marcha, las buenas cuadrillas se agendan rápido."),
+        ("Cotizá antes del receso", "Pedí precios de materiales clave antes de las fiestas."),
+        ("Enero con todo listo", "Plano, cómputo y permisos resueltos en diciembre."),
+        ("Pagá por avance", "Cada pago contra un avance medido en obra, no por adelantado.")],
+        "y te armamos el cómputo y el plan de pagos")
+
+
 POSTS = {"sector": [sector_1, sector_2, sector_3], "tormentas": [clima_1, clima_2, clima_3],
          "plano": [plano_1, plano_2, plano_3], "etapas": [etapas_1, etapas_2, etapas_3],
          "deuda": [deuda_1, deuda_2, deuda_3], "salon": [salon_1, salon_2, salon_3],
-         "plantas": [plantas_1, plantas_2, plantas_3], "renta": [renta_1, renta_2, renta_3]}
+         "plantas": [plantas_1, plantas_2, plantas_3], "renta": [renta_1, renta_2, renta_3],
+         "pago": [pago_1, pago_2, pago_3]}
 
 
 def build(key, outdir):

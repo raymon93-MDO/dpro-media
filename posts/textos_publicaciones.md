@@ -364,3 +364,21 @@ Render ilustrativo · diseño original DPRO
 📍 Capiatá · Central · Paraguay
 
 #DPRO #CasaConSalón #LocalComercial #ConstruirEnParaguay #Capiatá #Paraguay
+
+---
+
+## Novedades · Se destraba el pago a las constructoras (posts/2026-12-02-pago-constructoras, pago_1 → pago_3)
+
+▶️ Se destraba el pago a las constructoras
+El Gobierno anunció el 25/11 hasta US$ 300 millones para pagar la deuda con las empresas constructoras antes de fin de año. Una parte sale del Tesoro y otra de un préstamo que todavía necesita aprobación del Congreso. Los intereses por mora (unos US$ 70 millones) quedan para resolver aparte. Capaco y Cavialpa esperan que el pago llegue antes de fin de año. (Fuentes: La Nación, 26/11/2026; ABC Color, 27/11/2026)
+
+Si la obra se reactiva, adelantate:
+👷 Reservá tu cuadrilla con tiempo
+🧱 Cotizá materiales clave antes de las fiestas
+📐 Plano, cómputo y permisos resueltos en diciembre para arrancar en enero
+💵 Pagá por avance medido en obra, no por adelantado
+
+📲 Escribí PLANO por WhatsApp
+📍 Capiatá · Central · Paraguay
+
+#DPRO #ConstruirEnParaguay #NoticiasConstrucción #CasaPropia #Capiatá #Paraguay
