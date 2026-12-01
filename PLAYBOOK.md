@@ -83,3 +83,4 @@ Verificar con `curl` que devuelva 200 e `image/jpeg` antes de publicar.
 | 2026-11-24 | Reel Casa Ñandutí 92 (video Gemini) | https://www.instagram.com/reel/DgI-vRZjZ0Y/ | Post 1358249884048379_122104013415555754 |
 | 2026-11-27 | Tu casa, por etapas (educativo, carrusel) | https://www.instagram.com/p/DgQtEeFjRdC/ | Post 1358249884048379_122107000479555754 |
 | 2026-11-30 | Casa Salón Yvoty (carrusel con render) | https://www.instagram.com/p/DgYbmLCDB_O/ | Post 1358249884048379_122109295239555754 |
+| 2026-12-01 | Reel Casa Salón Yvoty (video Gemini) | https://www.instagram.com/reel/DgbAVUHTCED/ | Post 1358249884048379_122109876759555754 |
