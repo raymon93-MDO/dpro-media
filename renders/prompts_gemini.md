@@ -60,6 +60,11 @@ Documentary photograph, vertical 4:5, of an active mid-size public building cons
 ### Salón comercial por dentro (informativo salón) → renders/info/salon_interior.jpg
 Interior architectural photograph, vertical 4:5, of a small newly finished retail space of 37 m² on the ground floor of a house in Paraguay, seen from inside toward the full-width black-framed glass storefront with the street visible outside at golden hour. Polished light grey porcelain floor, white walls, minimalist wooden counter, empty light wood shelves, warm recessed ceiling lights, a door at the back leading to a small bathroom. Clean and ready to open, no products, no signage. Real estate photography, full-frame camera, 24 mm lens, natural light mixed with warm interior lights, realistic textures, no oversaturation. No people, no text, no logos.
 
+### Series por etapas: lecciones de Inge (2/12)
+- El clima y la luz cambian entre etapas (mañana nublada, mediodía, día de lluvia con charcos, atardecer): son semanas o meses distintos.
+- El entorno cambia como en una obra real: la carretilla, los montones de arena y los materiales se mueven de lugar o desaparecen; la vegetación crece; aparecen y se van andamios, bolsas, tachos. Nada queda clavado en el mismo sitio de una foto a otra.
+- Pedirlo explícito en cada etapa: "cambiá el clima a ..., mové o sacá la carretilla y los materiales, que se note que pasaron semanas".
+
 ### Casa Tajy 120 por etapas (historias) → renders/info/tajy_etapa1..4.jpg
 Subir renders/tajy120_render.jpg y pedir, de a una: "Editá esta imagen: la MISMA casa, mismo terreno, mismo ángulo de cámara y misma luz, pero en obra, etapa X. Fotografía documental realista, sin personas en primer plano, sin texto ni logos."
 1. Cimientos: terreno limpio y nivelado con zanjas de cimiento, armaduras de hierro y vigas de fundación de hormigón recién hechas, estacas y hilos de replanteo, montones de arena y piedra triturada.
