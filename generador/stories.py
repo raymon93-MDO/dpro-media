@@ -85,6 +85,27 @@ def story_respuesta(vf, afirmacion, explicacion):
                + foot("Escribí PLANO por WhatsApp"))
 
 
+def story_photo(img, kicker, titulo, texto, pie="Imagen ilustrativa · Proyecto DPRO", cta="Escribí PLANO por WhatsApp"):
+    """Historia con foto de Gemini a sangre completa y texto mínimo sobre degradés."""
+    from slides4 import LOGO_W
+    b = b64_cover(img, W, H, focus=0.5)
+    s1, y = lines(72, 1470, titulo, 76, 936, "#FFFFFF", 300, 1.12)
+    s2, _ = lines(72, y + 10, texto, 34, 900, "#E8E4DE", 400, 1.35)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">'
+            f'<image x="0" y="0" width="{W}" height="{H}" href="data:image/jpeg;base64,{b}"/>'
+            '<defs><linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0.55"/>'
+            '<stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>'
+            '<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E1114" stop-opacity="0"/>'
+            '<stop offset="0.45" stop-color="#0E1114" stop-opacity="0.78"/><stop offset="1" stop-color="#0E1114" stop-opacity="0.95"/></linearGradient></defs>'
+            f'<rect width="{W}" height="300" fill="url(#t)"/><rect y="1180" width="{W}" height="740" fill="url(#b)"/>'
+            f'<image x="72" y="80" width="84" height="{84*357/456:.0f}" href="data:image/png;base64,{LOGO_W}"/>'
+            + T(W - 72, 130, kicker, 26, 600, "#FFFFFF", "end", ls=6)
+            + s1 + s2
+            + f'<line x1="72" y1="1770" x2="{W-72}" y2="1770" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="2"/>'
+            + T(72, 1830, cta, 32, 600, ORANGE) + T(W - 72, 1830, pie, 22, 400, "#AEB8C2", "end")
+            + '</svg>')
+
+
 def save(svg, out):
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
     tmp = out + ".svg"

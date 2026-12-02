@@ -48,6 +48,13 @@ Verificar con `curl` que devuelva 200 e `image/jpeg` antes de publicar.
 - Semana 16–20/11 (aprobada y programada). Semana 23–27/11: lunes "Cómo leer un plano" y viernes "Casa por etapas" aprobados y programados como prueba (Chapa decide después si sigue el formato educativo); el miércoles 25 va con novedades frescas. Antes: Quinta Lapacho (`posts/2026-11-16-quinta-lapacho/`), Novedades BCP (`posts/2026-11-18-novedades-construccion/`), Tormentas (`posts/2026-11-20-casa-tormentas/`). `posts/proximos/` quedó vacío: los 4 modelos ya tienen carrusel. Láminas informativas: `python3 generador/info.py <sector|tormentas> <salida>`.
 - Textos de los modelos: `posts/textos_publicaciones.md`.
 
+## Reglas de calidad y mercado (Inge, 2/12/2026)
+
+- **Nada de íconos ni dibujos lineales.** Todas las imágenes (portadas, informativos, historias) son fotorrealistas de Gemini, profesionales, que no parezcan IA (prompts en `renders/prompts_gemini.md`, sección "Fotos para informativos e historias"). Fotos en `renders/info/`. Portada con foto: `photo_cover()` en `generador/info.py`. Siempre con leyenda "Imagen ilustrativa" / "Render ilustrativo".
+- Aplica a lo que se planifique desde el 2/12: lo ya programado (novedades 2/12, informativo salón 4/12) se publica como estaba.
+- **Historias:** diversas y realistas, de proyectos futuros; ser ingeniosos. Formato base `story_photo()` en `generador/stories.py` (foto a sangre + texto mínimo). Serie modelo: "Así se construye" (el mismo render editado en Gemini en 4 etapas de obra + la casa terminada), una por día la semana antes de presentar el modelo. Instagram no permite stickers por API: la interacción se pide por mensaje.
+- **Siempre mirar qué vende en el mercado paraguayo** antes de proponer diseños o temas (InfoNegocios InfoMiCasa, InfoCasas, Última Hora, La Nación, Capadei). Lectura del 2/12/2026: el inversor local prefiere casas con patio/quincho y dúplex en Gran Asunción; la compra para alquilar crece (el alquiler cubre la cuota); los 2 dormitorios lideran en alquiler y en uso propio; zonas más buscadas en Central: Luque, Mariano Roque Alonso, San Bernardino (renta de temporada); el acceso al crédito es la gran traba.
+
 ## Proyectos nuevos (desde 24/11/2026)
 
 - Pedido de Inge (24/11): siempre tener diseños nuevos, cada uno completo con carrusel del modelo + Reel de Gemini + carrusel informativo. Un proyecto cada 2 semanas (lunes modelo, martes Reel, viernes informativo; los miércoles quedan para novedades).
