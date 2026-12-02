@@ -541,6 +541,60 @@ def pago_3():
         "y te armamos el cómputo y el plan de pagos")
 
 
+# ---------------- Portada con foto (Gemini) en lugar de íconos ----------------
+PHOTOS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "renders", "info")
+
+
+def photo_cover(img, n, total, kicker, label, t1, t2, sub, src=None, foot="y te asesoramos para tu obra"):
+    """Portada oscura con foto fotorrealista arriba (mismo estilo que los carruseles de modelos)."""
+    from slides4 import b64_cover, LOGO_W
+    IH = 960
+    b = b64_cover(img, W, IH, focus=0.55)
+    o = [f'<rect width="{W}" height="{H}" fill="#14181C"/>',
+         f'<image x="0" y="0" width="{W}" height="{IH}" href="data:image/jpeg;base64,{b}"/>',
+         '<defs><linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14181C" stop-opacity="0"/>'
+         '<stop offset="1" stop-color="#14181C" stop-opacity="1"/></linearGradient>'
+         '<linearGradient id="tp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0.4"/>'
+         '<stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>',
+         f'<rect width="{W}" height="220" fill="url(#tp)"/>',
+         f'<rect y="{IH-200}" width="{W}" height="201" fill="url(#sh)"/>',
+         f'<image x="68" y="56" width="74" height="{74*357/456:.0f}" href="data:image/png;base64,{LOGO_W}"/>',
+         T(W - 72, 104, f"{kicker}  ·  0{n}/0{total}", 18, 600, "#FFFFFF", "end", ls=3),
+         T(72, 1000, label, 18, 600, ORANGE, ls=5),
+         T(66, 1084, t1, 76, 300, "#FFFFFF"), T(66, 1164, t2, 76, 300, "#FFFFFF"),
+         T(72, 1214, sub, 24, 400, "#D8D3CA")]
+    if src:
+        o.append(T(72, 1262, src, 16, 400, "#AEB8C2"))
+    o.append(f'<line x1="72" y1="1282" x2="{W-72}" y2="1282" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1"/>')
+    o.append(T(72, 1322, "Imagen ilustrativa", 16, 400, "#AEB8C2"))
+    o.append(T(W - 72, 1322, "Deslizá →", 20, 600, ORANGE, "end"))
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{"".join(o)}</svg>'
+
+
+def _ph(name):
+    return os.path.join(PHOTOS, name)
+
+
+def pago_1():  # noqa: F811 (reemplaza la versión con ícono)
+    return photo_cover(_ph("pago_obra.jpg"), 1, 3, "NOVEDADES DEL SECTOR", "GOBIERNO · CAPACO · NOVIEMBRE 2026",
+                       "Se destraba el pago", "a las constructoras", "Qué se anunció y qué significa para tu obra", SRC_PAGO)
+
+
+def salon_1():  # noqa: F811
+    return photo_cover(_ph("salon_interior.jpg"), 1, 3, "TU CASA, TU NEGOCIO", "PLANIFICACIÓN",
+                       "Que tu casa", "te deje ingresos", "Un salón al frente: lo que hay que prever desde el plano")
+
+
+def plantas_1():  # noqa: F811
+    return photo_cover(_ph("plantas.jpg"), 1, 3, "¿QUÉ CONVIENE?", "DISEÑO",
+                       "¿1 planta", "o 2 plantas?", "Cómo elegir según tu lote, tu familia y tu presupuesto")
+
+
+def renta_1():  # noqa: F811
+    return photo_cover(_ph("renta.jpg"), 1, 3, "INVERSIÓN", "CONSTRUIR PARA ALQUILAR",
+                       "Construir", "para alquilar", "Cómo pensar departamentos para alquilar desde el plano")
+
+
 POSTS = {"sector": [sector_1, sector_2, sector_3], "tormentas": [clima_1, clima_2, clima_3],
          "plano": [plano_1, plano_2, plano_3], "etapas": [etapas_1, etapas_2, etapas_3],
          "deuda": [deuda_1, deuda_2, deuda_3], "salon": [salon_1, salon_2, salon_3],

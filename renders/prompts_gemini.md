@@ -47,3 +47,22 @@ Photorealistic architectural render, vertical 4:5, eye-level three-quarter front
 ## 7. Renta Trío 45 (3 departamentos en hilera)
 
 Photorealistic architectural render, vertical 4:5, eye-level perspective view at golden hour, looking down a long 12x30 m lot in Paraguay. Three identical modern single-story one-bedroom apartments built in a row, one behind the other, along the right side of the lot, each 8 m wide, separated by low walls. A straight 1.5 m wide concrete side walkway with low garden lights runs along the left, giving each unit its own entrance. Each unit has a small covered front gallery under a thin white concrete slab, a black-framed sliding glass door, a wood-slat entrance door, walls in exposed red brick combined with white plaster, flat roofs with thin parapets. Small lawn strips, ornamental grasses, a pink lapacho tree near the street. Single story only. Clean, contemporary real estate photography. No people, no text, no logos.
+
+---
+
+## Fotos para informativos e historias (desde 2/12/2026)
+
+Pedido de Inge: nada de íconos dibujados; todas las imágenes fotorrealistas de Gemini, profesionales, que no parezcan IA. Reglas extra para que se vean reales: "documentary architectural photography, shot on a full-frame camera with a 35 mm lens, natural light, realistic textures, slight dust and imperfections, no oversaturation, no HDR look, no text, no logos, no recognizable brands". Personas solo de espaldas o lejos, sin caras. Siempre con la leyenda "Imagen ilustrativa" o "Render ilustrativo": nunca presentarlas como obras reales de DPRO.
+
+### Obra en marcha (novedades: pago a constructoras) → renders/info/pago_obra.jpg
+Documentary photograph, vertical 4:5, of an active mid-size public building construction site in Paraguay on a clear morning: reinforced concrete frame of a three-story building, eucalyptus shoring props under a fresh slab, rebar sticking out of the top columns, ceramic hollow bricks stacked on pallets, a small concrete mixer, two workers in hard hats and reflective vests seen from behind in the distance, red soil, a few trees around. Shot on a full-frame camera with a 35 mm lens, natural light, realistic textures and dust, slight imperfections, no oversaturation, no HDR look. No text, no logos, no brand names, no faces.
+
+### Salón comercial por dentro (informativo salón) → renders/info/salon_interior.jpg
+Interior architectural photograph, vertical 4:5, of a small newly finished retail space of 37 m² on the ground floor of a house in Paraguay, seen from inside toward the full-width black-framed glass storefront with the street visible outside at golden hour. Polished light grey porcelain floor, white walls, minimalist wooden counter, empty light wood shelves, warm recessed ceiling lights, a door at the back leading to a small bathroom. Clean and ready to open, no products, no signage. Real estate photography, full-frame camera, 24 mm lens, natural light mixed with warm interior lights, realistic textures, no oversaturation. No people, no text, no logos.
+
+### Casa Tajy 120 por etapas (historias) → renders/info/tajy_etapa1..4.jpg
+Subir renders/tajy120_render.jpg y pedir, de a una: "Editá esta imagen: la MISMA casa, mismo terreno, mismo ángulo de cámara y misma luz, pero en obra, etapa X. Fotografía documental realista, sin personas en primer plano, sin texto ni logos."
+1. Cimientos: terreno limpio y nivelado con zanjas de cimiento, armaduras de hierro y vigas de fundación de hormigón recién hechas, estacas y hilos de replanteo, montones de arena y piedra triturada.
+2. Estructura: columnas y vigas de hormigón armado de planta baja terminadas, losa del primer piso recién hormigonada sostenida con puntales de eucalipto, hierros de espera arriba de las columnas.
+3. Muros y losa superior: paredes de planta baja y planta alta levantadas (ladrillo cerámico hueco y el volumen de ladrillo visto), losa de techo terminada, vanos de ventanas sin aberturas, andamios metálicos.
+4. Terminaciones: revoque y pintura blanca en curso, aberturas negras ya colocadas, listones de madera del balcón a medio instalar, la galería todavía sin piso terminado.
