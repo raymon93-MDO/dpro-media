@@ -75,6 +75,18 @@ Verificar con `curl` que devuelva 200 e `image/jpeg` antes de publicar.
 - Publicación: Instagram `create_video_post` con `cover_url`. **raw.githubusercontent.com sirve el MP4 como application/octet-stream**, así que el video se publica desde jsDelivr fijado al commit: `https://cdn.jsdelivr.net/gh/raymon93-MDO/dpro-media@<commit>/posts/<carpeta>/<video>.mp4` (verificado: 200 y video/mp4). En la Página de Facebook: `create_photo_post` con la portada y el texto (Windsor no publica videos en la Página).
 - Motivo: en el informe del 06–12/11 los carruseles solo llegaron a seguidores (alcance 15 y 12). El Reel es el formato que Instagram muestra a quienes no te siguen.
 
+## Aprendizajes de rendimiento (leer antes de proponer contenido)
+
+Informe del 4/12/2026 (semanas 21–27/11 y 28/11–4/12, Instagram vía Windsor). Inge pidió (4/12) que estos aprendizajes se tengan en cuenta al armar las publicaciones nuevas.
+
+- **Reels: el arranque decide todo.** Salteo en los primeros 3 s: Lapacho 64 % (alcance 44), Ñandutí 74 % (alcance 38, 23 no seguidores ese día), Yvoty 80 % (alcance 5, casi 0 no seguidores). Tiempo promedio visto: 4–6 s de unos 19 s. Para el próximo Reel (Tajy, 15/12): abrir con la toma más fuerte (interior iluminado o la casa terminada), una frase grande en pantalla desde el primer segundo y una duración de 10–12 s. La serie "Así se construye" (etapas → casa terminada) es buen gancho para un Reel.
+- **Carruseles:** llegan casi solo a seguidores (alcance promedio de unas 7 personas). Los de modelo con render rinden más que los educativos (alcance promedio 11 contra 5).
+- **Formato educativo (en prueba):** Tormentas, Plano y Etapas tuvieron alcance de 4–7 y 0 guardados y compartidos. Propuesta pendiente de decisión de Inge: pasarlo a Reel corto o publicarlo 1 vez cada 2 semanas, cerrando con un llamado a guardar ("guardalo para cuando arranques tu obra").
+- **Pedir respuesta en el texto:** hay 0 comentarios desde el 10/11 y 0 toques en los enlaces del perfil. Sumar en cada pie una pregunta concreta (ej.: "¿Salón abajo o quincho atrás? Comentá") además de "Escribí PLANO por WhatsApp", y revisar que el perfil tenga botón de WhatsApp activo.
+- **Facebook (Página):** las publicaciones tienen 0–3 personas alcanzadas; el post del Reel con portada tuvo 0. Seguidores de la Página: 2 al 4/12.
+- **Pendiente de verificar:** la publicación de novedades del 2/12 no aparece ni en Instagram ni en Facebook.
+- Base al 4/12: 36 seguidores en Instagram.
+
 ## Registro de publicaciones
 
 | Fecha | Post | Instagram | Facebook |
