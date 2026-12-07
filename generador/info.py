@@ -545,7 +545,8 @@ def pago_3():
 PHOTOS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "renders", "info")
 
 
-def photo_cover(img, n, total, kicker, label, t1, t2, sub, src=None, foot="y te asesoramos para tu obra"):
+def photo_cover(img, n, total, kicker, label, t1, t2, sub, src=None, foot="y te asesoramos para tu obra",
+                legend="Imagen ilustrativa", cta="Deslizá →"):
     """Portada oscura con foto fotorrealista arriba (mismo estilo que los carruseles de modelos)."""
     from slides4 import b64_cover, LOGO_W
     IH = 960
@@ -566,8 +567,8 @@ def photo_cover(img, n, total, kicker, label, t1, t2, sub, src=None, foot="y te 
     if src:
         o.append(T(72, 1262, src, 16, 400, "#AEB8C2"))
     o.append(f'<line x1="72" y1="1282" x2="{W-72}" y2="1282" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1"/>')
-    o.append(T(72, 1322, "Imagen ilustrativa", 16, 400, "#AEB8C2"))
-    o.append(T(W - 72, 1322, "Deslizá →", 20, 600, ORANGE, "end"))
+    o.append(T(72, 1322, legend, 16, 400, "#AEB8C2"))
+    o.append(T(W - 72, 1322, cta, 20, 600, ORANGE, "end"))
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{"".join(o)}</svg>'
 
 
@@ -595,11 +596,99 @@ def renta_1():  # noqa: F811
                        "Construir", "para alquilar", "Cómo pensar departamentos para alquilar desde el plano")
 
 
-POSTS = {"sector": [sector_1, sector_2, sector_3], "tormentas": [clima_1, clima_2, clima_3],
+# ---------------- Semana 7–11/12/2026 ----------------
+SRC_2027 = "Fuentes: ABC Color (5/12/2026) e InfoNegocios (27/11/2026)"
+F_2027 = "y planificá tu obra 2027 con números claros"
+
+
+def s2027_1():
+    return photo_cover(_ph("pago_obra.jpg"), 1, 3, "NOVEDADES DEL SECTOR", "BCP · MOPC · CAPACO · DICIEMBRE 2026",
+                       "La construcción", "se prepara para 2027", "Qué dicen los números y qué significa para tu obra",
+                       SRC_2027)
+
+
+def s2027_2():
+    o = [header(2, 3, "LOS DATOS"), T(66, 220, "Lo que se viene", 56, 300, INK)]
+    stats = [("US$ 300 M", "pago previsto a constructoras en diciembre (≈ 81 % de la deuda)"),
+             ("US$ 931 M", "previstos por el MOPC para obras en 2027"),
+             ("20 al 23/5", "Constructecnia 2027, en Luque")]
+    y = 330
+    for v, lab in stats:
+        o.append(T(72, y + 60, v, 80, 300, ORANGE))
+        o.append(T(72, y + 102, lab.upper(), 16, 600, MUTED, ls=2))
+        y += 170
+    y += 10
+    o.append(f'<line x1="72" y1="{y}" x2="{W-72}" y2="{y}" stroke="{RULE}" stroke-width="1"/>')
+    y += 60
+    for t in ["Según el BCP, la construcción creció 5,8 % en 2025; para 2026 se proyecta 3,5 %.",
+              "Capaco pide un calendario de pagos con fechas claras para sostener el ritmo de obra en 2027."]:
+        o.append(T(72, y, "—", 26, 400, ORANGE))
+        s, y = para(116, y, t, 26, 860)
+        o.append(s)
+        y += 22
+    o.append(source(SRC_2027))
+    o.append(footer(F_2027))
+    return doc("\n".join(o))
+
+
+def s2027_3():
+    return _tips(3, "PARA TU OBRA", "Si arrancás en 2027", [
+        ("Plano y cómputo en diciembre", "Con todo definido, en enero solo queda arrancar."),
+        ("Reservá tu cuadrilla", "Si el sector toma ritmo, las buenas cuadrillas se agendan rápido."),
+        ("Pagá por avance", "Cada pago contra un avance medido en obra, no por adelantado."),
+        ("Mirá novedades en mayo", "Constructecnia reúne sistemas y terminaciones para comparar.")], F_2027)
+
+
+F_DIC = "y dejá tu obra lista para enero"
+
+
+def dic_1():
+    return photo_cover(os.path.join(os.path.dirname(PHOTOS), "brisa58_render.jpg"), 1, 3, "PLANIFICACIÓN",
+                       "PLANIFICACIÓN · DICIEMBRE", "¿Construís en 2027?", "Empezá en diciembre",
+                       "Lo que conviene dejar listo antes de las fiestas", legend="Render ilustrativo · Casa Brisa 58")
+
+
+def dic_2():
+    return _tips(2, "ANTES DE LAS FIESTAS", "Lo que se resuelve ahora", [
+        ("El plano de tu casa", "Diseño definido y planos listos para presentar en tu municipalidad."),
+        ("El cómputo por rubro", "Cuánto material y mano de obra lleva cada etapa, antes de comprar."),
+        ("Los papeles del lote", "Título y medidas al día: sin eso no hay permiso."),
+        ("Las etapas", "Qué se hace primero y qué puede esperar, según lo que podés invertir.")], F_DIC)
+
+
+def dic_3():
+    return _tips(3, "PARA ENERO", "Y así arrancás con todo", [
+        ("Cuadrilla agendada", "En enero muchas obras arrancan juntas: reservá con tiempo."),
+        ("Plan de pagos por avance", "Cada pago atado a una etapa terminada y medida."),
+        ("Guardá este post", "Repasalo cuando arranques tu obra.")], F_DIC, y=360, step=230)
+
+
+def _tajy(n, img, label, t1, t2, sub, legend="Imagen ilustrativa · etapa de obra", cta="Deslizá →"):
+    return photo_cover(_ph(img) if "/" not in img else img, n, 5, "ASÍ SE CONSTRUYE", label, t1, t2, sub,
+                       legend=legend, cta=cta)
+
+
+TAJY_R = os.path.join(os.path.dirname(PHOTOS), "tajy120_render.jpg")
+POSTS_TAJY = [
+    lambda: _tajy(1, "tajy_etapa1.jpg", "ETAPA 1 · CIMIENTOS", "Así se construye", "una casa de 2 plantas",
+                  "Replanteo, zanjas y vigas de fundación: la base de todo"),
+    lambda: _tajy(2, "tajy_etapa2.jpg", "ETAPA 2 · ESTRUCTURA", "Columnas, vigas", "y la primera losa",
+                  "Hormigón armado calculado para las 2 plantas"),
+    lambda: _tajy(3, "tajy_etapa3.jpg", "ETAPA 3 · MUROS Y LOSA", "Paredes arriba", "y techo cerrado",
+                  "Ladrillo cerámico, ladrillo visto y losa de techo"),
+    lambda: _tajy(4, "tajy_etapa4.jpg", "ETAPA 4 · TERMINACIONES", "Revoque, pintura", "y aberturas",
+                  "La casa empieza a mostrar cómo va a quedar"),
+    lambda: _tajy(5, TAJY_R, "EL LUNES 14/12 LA PRESENTAMOS", "Casa Tajy 120", "terminada",
+                  "Plano completo, vista 3D y ficha: el lunes", legend="Render ilustrativo", cta="Escribí PLANO"),
+]
+
+
+POSTS = {"sector":[sector_1, sector_2, sector_3], "tormentas": [clima_1, clima_2, clima_3],
          "plano": [plano_1, plano_2, plano_3], "etapas": [etapas_1, etapas_2, etapas_3],
          "deuda": [deuda_1, deuda_2, deuda_3], "salon": [salon_1, salon_2, salon_3],
          "plantas": [plantas_1, plantas_2, plantas_3], "renta": [renta_1, renta_2, renta_3],
-         "pago": [pago_1, pago_2, pago_3]}
+         "pago": [pago_1, pago_2, pago_3], "s2027": [s2027_1, s2027_2, s2027_3],
+         "diciembre": [dic_1, dic_2, dic_3], "tajyetapas": POSTS_TAJY}
 
 
 def build(key, outdir):
