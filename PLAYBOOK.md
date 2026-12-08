@@ -104,3 +104,4 @@ Informe del 4/12/2026 (semanas 21–27/11 y 28/11–4/12, Instagram vía Windsor
 | 2026-11-30 | Casa Salón Yvoty (carrusel con render) | https://www.instagram.com/p/DgYbmLCDB_O/ | Post 1358249884048379_122109295239555754 |
 | 2026-12-01 | Reel Casa Salón Yvoty (video Gemini) | https://www.instagram.com/reel/DgbAVUHTCED/ | Post 1358249884048379_122109876759555754 |
 | 2026-12-04 | Educativo · Que tu casa te deje ingresos | https://www.instagram.com/p/DgiuopXjA9g/ | Post 1358249884048379_122111572665555754 |
+| 2026-12-08 | Historia 1/5 · Así se construye Tajy 120 (cimientos) | Historia, media id 18139937623737220 | — |
