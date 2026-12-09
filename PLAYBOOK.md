@@ -60,6 +60,8 @@ Verificar con `curl` que devuelva 200 e `image/jpeg` antes de publicar.
 - Subir archivos: copiarlos a `Proyectos_Civil/DPRO_Modelos_Originales/Publicaciones/` (device_commit_files), stage a /mnt/user-data/uploads y usar file_upload sobre el input de archivo (parchar `HTMLInputElement.prototype.click` para que el botón no abra el selector nativo).
 - Fechas: escribir dd/mm/aaaa + Enter; horas y minutos clic en cada campo y escribir 19 / 00. Al terminar, "Tal vez más tarde" en la oferta de promoción (sin anuncios).
 - Programado el 9/12: Tajy carrusel 14/12, Reel 15/12, ¿1 o 2 plantas? 18/12, Trío carrusel 28/12, Reel 29/12, Construir para alquilar 30/12 (todo 19:00, IG + FB).
+- Historias en `latest/story_composer`: un archivo por historia, "Programar", llamar a `find` antes de usar los campos de fecha/hora (FB e IG por separado), 12:00. Desde el 9/12 todas las historias se programan acá (Windsor solo métricas).
+- Historias programadas el 9/12 (12:00, IG + FB): Tajy 3/5 10/12, 4/5 11/12, 5/5 12/12 (se borraron las tareas viejas de Windsor para no duplicar); Trío 45 1–5/5 el 21, 22, 23, 24 y 26/12.
 
 ## Control de realismo (Inge, 9/12/2026: "siempre controlar el realismo")
 
