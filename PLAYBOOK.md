@@ -50,7 +50,7 @@ Verificar con `curl` que devuelva 200 e `image/jpeg` antes de publicar.
 
 ## Decisiones de Inge (9/12/2026)
 
-- **Publicación: pasar a Meta Business Suite (gratis)** en lugar de Windsor (Windsor está en prueba, sin plan pago). Se programa desde el navegador de la compu de Inge; Meta publica sola a la hora fijada. Lo ya programado por Windsor (9/12 y 11/12) sale como estaba. Windsor se sigue usando para leer métricas mientras dure la prueba.
+- **Publicación: pasar a Meta Business Suite (gratis)** en lugar de Windsor (Windsor está en prueba, sin plan pago). Se programa desde el navegador de la compu de Inge; Meta publica sola a la hora fijada. Lo ya programado por Windsor (9/12 y 11/12) sale como estaba. Historias de la serie Tajy (9–12/12): Inge confirmó el 9/12 "publicá igual" por Windsor. Windsor se sigue usando para leer métricas mientras dure la prueba.
 - **Las obras reales de Inge son privadas: no se publican.** Todo el material visual sale de Gemini.
 - **Más realismo con seguimiento:** series de "obra en progreso" de los modelos DPRO (mismo render editado por etapas, clima y entorno que cambian, avance semana a semana) y Reels envolventes de 10–12 s (guion en `renders/prompts_gemini.md`, sección "Reels envolventes"). Siempre con la leyenda "Render ilustrativo" / "Imagen ilustrativa": nunca presentarlas como obras reales ni de clientes.
 
@@ -121,3 +121,4 @@ Informe del 4/12/2026 (semanas 21–27/11 y 28/11–4/12, Instagram vía Windsor
 | 2026-12-04 | Educativo · Que tu casa te deje ingresos | https://www.instagram.com/p/DgiuopXjA9g/ | Post 1358249884048379_122111572665555754 |
 | 2026-12-08 | Historia 1/5 · Así se construye Tajy 120 (cimientos) | Historia, media id 18139937623737220 | — |
 | 2026-12-09 | La construcción se prepara para 2027 (novedades, carrusel; era el del lunes 7/12, salió el 9/12 al recibir el ok) | https://www.instagram.com/p/DguqPw7DsYR/ | Post 1358249884048379_122113802199555754 |
+| 2026-12-09 | Historia 2/5 · Así se construye Tajy 120 (estructura) | Historia, media id 18018889193975807 (publicada 12:12 con OK de Inge) | — |
