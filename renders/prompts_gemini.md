@@ -71,3 +71,33 @@ Subir renders/tajy120_render.jpg y pedir, de a una: "Editá esta imagen: la MISM
 2. Estructura: columnas y vigas de hormigón armado de planta baja terminadas, losa del primer piso recién hormigonada sostenida con puntales de eucalipto, hierros de espera arriba de las columnas.
 3. Muros y losa superior: paredes de planta baja y planta alta levantadas (ladrillo cerámico hueco y el volumen de ladrillo visto), losa de techo terminada, vanos de ventanas sin aberturas, andamios metálicos.
 4. Terminaciones: revoque y pintura blanca en curso, aberturas negras ya colocadas, listones de madera del balcón a medio instalar, la galería todavía sin piso terminado.
+
+---
+
+## Reels envolventes (pedido de Inge 9/12/2026)
+
+Objetivo: que el Reel atrape desde el primer segundo y se sienta como recorrer una casa de verdad. Duración 10–12 s, 9:16, frase grande en pantalla desde 0 s, pregunta para comentar al final. Los renders siempre llevan "Render ilustrativo". Lo que muestre obra real tiene que ser filmado por Inge (celular, horizontal no: vertical).
+
+Guion base (4 tomas):
+1. 0–3 s · Interior (gancho): cámara que entra al estar iluminado. Texto: "¿Te imaginás vivir acá?"
+2. 3–5 s · Obra: empuje lento sobre una etapa de obra (foto de etapa o video real de Inge). Texto: "Así arranca".
+3. 5–9 s · Fachada terminada: órbita lenta al atardecer, luces que se encienden. Texto: el nombre del modelo + m².
+4. 9–12 s · Cierre: pregunta concreta ("¿Dormitorio arriba o abajo? Comentá 1 o 2") + "Escribí PLANO".
+
+### Casa Tajy 120 · render interior (estar-cocina) → renders/tajy120_interior.jpg
+Photorealistic interior architectural photograph, vertical 9:16, of the ground-floor open living and kitchen of a modern two-story family house in Paraguay, seen from the entrance toward a large black-framed sliding glass door that opens to a covered gallery and garden at golden hour. Light grey porcelain floor, white walls, one exposed red brick wall, wooden slat detail by the staircase with floating wooden steps, a kitchen island in light wood with a white top, warm recessed lights on, simple sofa and dining table for six. Full-frame camera, 24 mm lens, natural light, realistic textures, no oversaturation, no HDR look. No people, no text, no logos.
+
+### Casa Tajy 120 · clip 1 (interior, gancho) a partir de tajy120_interior.jpg
+Vertical 9:16 cinematic architectural video based on the provided image. Smooth slow dolly forward through the living room toward the open sliding glass door, curtains moving gently with the breeze, warm lights glowing, the garden at golden hour becoming visible outside. Keep the architecture, materials and furniture identical to the image. Photorealistic, steady camera, 4 seconds, no people, no text.
+
+### Casa Tajy 120 · clip 2 (obra) a partir de renders/info/tajy_etapa3.jpg
+Vertical 9:16 documentary video based on the provided image. Very slow push-in toward the house under construction, light dust in the air, scaffolding and stacked bricks, a few leaves moving in the wind, natural morning light. Keep everything identical to the image. Realistic, handheld but stable, 3 seconds, no people, no text.
+
+### Casa Tajy 120 · clip 3 (fachada) a partir de renders/tajy120_render.jpg
+Vertical 9:16 cinematic architectural video based on the provided image. Slow orbit from left to right around the front of the house as golden hour turns into blue hour, the interior and gallery lights turning on one by one, pindó palm moving softly in the wind. Keep the house exactly as in the image: two stories, white plaster and red brick volumes, carport with one generic white SUV without brand. Photorealistic, smooth camera, 5 seconds, no people, no text.
+
+### Portada informativo "¿1 planta o 2 plantas?" → renders/info/plantas.jpg
+Documentary architectural photograph, vertical 4:5, of two neighboring modern houses on a quiet residential street in Central, Paraguay, at golden hour: on the left a single-story house with a wide front gallery, on the right a two-story house with exposed red brick and white plaster on a narrower lot. Concrete sidewalk, lapacho tree, ornamental grasses. Full-frame camera, 35 mm lens, natural light, realistic textures, no oversaturation, no HDR look. No people, no text, no logos, no brands.
+
+### Portada informativo "Construir para alquilar" → renders/info/renta.jpg
+Documentary architectural photograph, vertical 4:5, of a long side walkway with low garden lights leading to three small modern one-bedroom rental units built in a row on a 12x30 m lot in Paraguay, each with its own wood-slat entrance door, black-framed windows, exposed red brick and white plaster, flat roofs, evening blue hour with warm porch lights on. Full-frame camera, 35 mm lens, realistic textures, no oversaturation. No people, no text, no logos.
