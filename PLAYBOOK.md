@@ -54,6 +54,15 @@ Verificar con `curl` que devuelva 200 e `image/jpeg` antes de publicar.
 - **Las obras reales de Inge son privadas: no se publican.** Todo el material visual sale de Gemini.
 - **Más realismo con seguimiento:** series de "obra en progreso" de los modelos DPRO (mismo render editado por etapas, clima y entorno que cambian, avance semana a semana) y Reels envolventes de 10–12 s (guion en `renders/prompts_gemini.md`, sección "Reels envolventes"). Siempre con la leyenda "Render ilustrativo" / "Imagen ilustrativa": nunca presentarlas como obras reales ni de clientes.
 
+## Control de realismo (Inge, 9/12/2026: "siempre controlar el realismo")
+
+Antes de mostrar o usar cualquier imagen o video de Gemini, revisarlo cuadro por cuadro (hoja de 8 cuadros por clip) y descartar o recortar si aparece:
+- arquitectura que cambia durante el clip (ventanas que se vuelven paneles, pisos o columnas que aparecen, volúmenes que se deforman);
+- elementos que se duplican o aparecen de la nada (palmeras, autos, cortinas, personas);
+- materiales o colores que cambian respecto del render; autos con marca; texto o logos;
+- en series por etapas: mismo ángulo y mismo terreno, pero clima, luz, materiales y carretilla que cambian; nada clavado en el mismo lugar.
+Lección del 9/12: las **órbitas de cámara** hacen que Veo invente arquitectura (fachada Tajy: panel negro en la ventana y palmera duplicada desde el segundo 3). Para fachadas usar **empuje lento casi fijo** y usar solo los segundos que pasan el control.
+
 ## Reglas de calidad y mercado (Inge, 2/12/2026)
 
 - **Nada de íconos ni dibujos lineales.** Todas las imágenes (portadas, informativos, historias) son fotorrealistas de Gemini, profesionales, que no parezcan IA (prompts en `renders/prompts_gemini.md`, sección "Fotos para informativos e historias"). Fotos en `renders/info/`. Portada con foto: `photo_cover()` en `generador/info.py`. Siempre con leyenda "Imagen ilustrativa" / "Render ilustrativo".
