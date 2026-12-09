@@ -131,3 +131,4 @@ Informe del 4/12/2026 (semanas 21–27/11 y 28/11–4/12, Instagram vía Windsor
 | 2026-12-08 | Historia 1/5 · Así se construye Tajy 120 (cimientos) | Historia, media id 18139937623737220 | — |
 | 2026-12-09 | La construcción se prepara para 2027 (novedades, carrusel; era el del lunes 7/12, salió el 9/12 al recibir el ok) | https://www.instagram.com/p/DguqPw7DsYR/ | Post 1358249884048379_122113802199555754 |
 | 2026-12-09 | Historia 2/5 · Así se construye Tajy 120 (estructura) | Historia, media id 18018889193975807 (publicada 12:12 con OK de Inge) | — |
+| 2026-12-09 | ¿Construís en 2027? Empezá en diciembre (planificación, carrusel) | https://www.instagram.com/p/DgvmmLKFrD-/ | Post 1358249884048379_122113996845555754 |
