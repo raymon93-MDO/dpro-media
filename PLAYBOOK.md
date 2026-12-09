@@ -54,6 +54,13 @@ Verificar con `curl` que devuelva 200 e `image/jpeg` antes de publicar.
 - **Las obras reales de Inge son privadas: no se publican.** Todo el material visual sale de Gemini.
 - **Más realismo con seguimiento:** series de "obra en progreso" de los modelos DPRO (mismo render editado por etapas, clima y entorno que cambian, avance semana a semana) y Reels envolventes de 10–12 s (guion en `renders/prompts_gemini.md`, sección "Reels envolventes"). Siempre con la leyenda "Render ilustrativo" / "Imagen ilustrativa": nunca presentarlas como obras reales ni de clientes.
 
+## Meta Business Suite (desde 9/12/2026)
+
+- Instagram @dpro_proyectos_obras quedó vinculado a la Página el 9/12 (Inge confirmó con su llave de acceso). Programar desde business.facebook.com con Claude in Chrome: carruseles en `latest/composer`, Reels en `latest/reels_composer` (el composer común rechaza 9:16).
+- Subir archivos: copiarlos a `Proyectos_Civil/DPRO_Modelos_Originales/Publicaciones/` (device_commit_files), stage a /mnt/user-data/uploads y usar file_upload sobre el input de archivo (parchar `HTMLInputElement.prototype.click` para que el botón no abra el selector nativo).
+- Fechas: escribir dd/mm/aaaa + Enter; horas y minutos clic en cada campo y escribir 19 / 00. Al terminar, "Tal vez más tarde" en la oferta de promoción (sin anuncios).
+- Programado el 9/12: Tajy carrusel 14/12, Reel 15/12, ¿1 o 2 plantas? 18/12, Trío carrusel 28/12, Reel 29/12, Construir para alquilar 30/12 (todo 19:00, IG + FB).
+
 ## Control de realismo (Inge, 9/12/2026: "siempre controlar el realismo")
 
 Antes de mostrar o usar cualquier imagen o video de Gemini, revisarlo cuadro por cuadro (hoja de 8 cuadros por clip) y descartar o recortar si aparece:
