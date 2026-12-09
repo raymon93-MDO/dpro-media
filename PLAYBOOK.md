@@ -48,6 +48,12 @@ Verificar con `curl` que devuelva 200 e `image/jpeg` antes de publicar.
 - Semana 16–20/11 (aprobada y programada). Semana 23–27/11: lunes "Cómo leer un plano" y viernes "Casa por etapas" aprobados y programados como prueba (Chapa decide después si sigue el formato educativo); el miércoles 25 va con novedades frescas. Antes: Quinta Lapacho (`posts/2026-11-16-quinta-lapacho/`), Novedades BCP (`posts/2026-11-18-novedades-construccion/`), Tormentas (`posts/2026-11-20-casa-tormentas/`). `posts/proximos/` quedó vacío: los 4 modelos ya tienen carrusel. Láminas informativas: `python3 generador/info.py <sector|tormentas> <salida>`.
 - Textos de los modelos: `posts/textos_publicaciones.md`.
 
+## Decisiones de Inge (9/12/2026)
+
+- **Publicación: pasar a Meta Business Suite (gratis)** en lugar de Windsor (Windsor está en prueba, sin plan pago). Se programa desde el navegador de la compu de Inge; Meta publica sola a la hora fijada. Lo ya programado por Windsor (9/12 y 11/12) sale como estaba. Windsor se sigue usando para leer métricas mientras dure la prueba.
+- **Las obras reales de Inge son privadas: no se publican.** Todo el material visual sale de Gemini.
+- **Más realismo con seguimiento:** series de "obra en progreso" de los modelos DPRO (mismo render editado por etapas, clima y entorno que cambian, avance semana a semana) y Reels envolventes de 10–12 s (guion en `renders/prompts_gemini.md`, sección "Reels envolventes"). Siempre con la leyenda "Render ilustrativo" / "Imagen ilustrativa": nunca presentarlas como obras reales ni de clientes.
+
 ## Reglas de calidad y mercado (Inge, 2/12/2026)
 
 - **Nada de íconos ni dibujos lineales.** Todas las imágenes (portadas, informativos, historias) son fotorrealistas de Gemini, profesionales, que no parezcan IA (prompts en `renders/prompts_gemini.md`, sección "Fotos para informativos e historias"). Fotos en `renders/info/`. Portada con foto: `photo_cover()` en `generador/info.py`. Siempre con leyenda "Imagen ilustrativa" / "Render ilustrativo".
