@@ -31,7 +31,7 @@ def png(s, path):
     subprocess.run(["rsvg-convert", path + ".svg", "-o", path], check=True)
 
 
-SHADOW = ('<defs><linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0.6"/>'
+SHADOW = ('<defs><linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0.78"/>'
           '<stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>'
           '<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/>'
           '<stop offset="1" stop-color="#000" stop-opacity="0.7"/></linearGradient>'
@@ -39,13 +39,14 @@ SHADOW = ('<defs><linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset
 
 
 def frase(texto, chico=""):
-    o = [SHADOW, f'<rect width="{W}" height="760" fill="url(#t)"/>', '<g filter="url(#s)">']
+    o = [SHADOW, f'<rect width="{W}" height="900" fill="url(#t)"/>', '<g filter="url(#s)">']
     y = 300
     for ln in wrap(texto, 92, 940):
         o.append(T(70, y, ln, 92, 600, "#FFFFFF"))
         y += 104
     if chico:
-        o.append(T(72, y + 10, chico, 40, 500, ORANGE))
+        o.append(f'<rect x="72" y="{y-18}" width="64" height="6" fill="{ORANGE}"/>')
+        o.append(T(72, y + 44, chico, 44, 600, "#FFFFFF"))
     o.append("</g>")
     return svg("".join(o))
 
@@ -73,6 +74,19 @@ def main(guion_path, out):
     g = json.load(open(guion_path))
     tomas = g["tomas"]
     d = tempfile.mkdtemp()
+    # fotos fijas (etapas de obra, ambientes) → clip con zoom lento y audio en silencio
+    for i, t in enumerate(tomas):
+        if t.get("img"):
+            n_fr = int(round((t["dur"] + 0.2) * 30))
+            z = t.get("zoom", 0.0006)
+            tmp = f"{d}/img{i}.mp4"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", t["img"],
+                            "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
+                            "-filter_complex", f"[0:v]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,"
+                            f"zoompan=z='1+{z}*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n_fr}:s={W}x{H}:fps=30[v]",
+                            "-map", "[v]", "-map", "1:a", "-t", f"{t['dur'] + 0.2}", "-c:v", "libx264", "-crf", "18",
+                            "-pix_fmt", "yuv420p", "-c:a", "aac", tmp], check=True)
+            t["clip"], t["desde"] = tmp, 0.0
     ins, fc = [], []
     for i, t in enumerate(tomas):
         ins += ["-ss", str(t["desde"]), "-t", str(t["dur"]), "-i", t["clip"]]
@@ -103,9 +117,9 @@ def main(guion_path, out):
     fc.append(f"[{L0+1}:v]format=rgba,fade=t=in:st={t_c}:d=0.35:alpha=1[cl]")
     last = "o0"
     for i in range(n):
-        s = starts[i]
-        e = t_c if i == n - 1 else starts[i + 1] + X
-        fc.append(f"[{L0+2+i}:v]format=rgba,fade=t=in:st={s:.2f}:d=0.2:alpha=1,fade=t=out:st={e-0.25:.2f}:d=0.25:alpha=1[f{i}]")
+        s = starts[i] + (X if i else 0)
+        e = t_c if i == n - 1 else starts[i + 1]
+        fc.append(f"[{L0+2+i}:v]format=rgba,fade=t=in:st={s:.2f}:d=0.15:alpha=1,fade=t=out:st={e-0.2:.2f}:d=0.2:alpha=1[f{i}]")
         fc.append(f"[{last}][f{i}]overlay=0:0[o{i+1}]")
         last = f"o{i+1}"
     fc.append(f"[{last}][cl]overlay=0:0,format=yuv420p[vo]")

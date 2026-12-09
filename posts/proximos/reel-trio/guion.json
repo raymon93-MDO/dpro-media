@@ -1,0 +1,9 @@
+{"tomas":[
+ {"clip":"renders/clips/trio_clip_interior.mp4","desde":0.0,"dur":2.6,"texto":"¿Y si te pagaran la cuota?","chico":"Renta Trío 45 · 3 departamentos"},
+ {"img":"renders/info/trio_etapa1.jpg","dur":1.3,"texto":"Así se construye","chico":"1 · Cimientos"},
+ {"img":"renders/info/trio_etapa2.jpg","dur":1.3,"texto":"Así se construye","chico":"2 · Estructura"},
+ {"img":"renders/info/trio_etapa3.jpg","dur":1.3,"texto":"Así se construye","chico":"3 · Muros y revoques"},
+ {"img":"renders/info/trio_etapa4.jpg","dur":1.3,"texto":"Así se construye","chico":"4 · Terminaciones"},
+ {"img":"renders/renta45_render.jpg","dur":4.6,"texto":"3 unidades para alquilar","chico":"45 m² cada una · entrada propia","zoom":0.0005}],
+ "cierre":{"pregunta":"¿Construirías para alquilar?","accion":"Comentá SÍ o NO"},
+ "leyenda":"Render ilustrativo · Proyecto DPRO"}
