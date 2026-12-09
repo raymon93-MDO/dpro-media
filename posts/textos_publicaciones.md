@@ -382,3 +382,35 @@ Si la obra se reactiva, adelantate:
 📍 Capiatá · Central · Paraguay
 
 #DPRO #ConstruirEnParaguay #NoticiasConstrucción #CasaPropia #Capiatá #Paraguay
+
+---
+
+## Reel · Casa Tajy 120 (posts/proximos/reel-tajy/reel_tajy.mp4)
+
+🎬 Casa Tajy 120: de los cimientos a la casa terminada
+Así se construye una casa de 2 plantas, etapa por etapa.
+
+🛏️ 3 dormitorios + estudio · 📐 120 m² · 🌳 patio libre en lote de 12x30
+¿Qué etapa te gustaría ver más? Comentá 1, 2, 3 o 4 👇
+
+Render ilustrativo · proyecto DPRO
+📲 Escribí PLANO por WhatsApp
+📍 Capiatá · Central · Paraguay
+
+#DPRO #CasaDosPlantas #ObraEnProgreso #ConstruirEnParaguay #Capiatá #Paraguay
+
+---
+
+## Reel · Renta Trío 45 (posts/proximos/reel-trio/reel_trio.mp4)
+
+🎬 Renta Trío 45: 3 departamentos, etapa por etapa
+De la zanja al departamento listo para alquilar.
+
+🏘️ 3 unidades de 45 m² · 🚶 entrada propia · ⚡ medidores separados
+¿Construirías para alquilar? Comentá SÍ o NO 👇
+
+Render ilustrativo · proyecto DPRO
+📲 Escribí PLANO por WhatsApp
+📍 Capiatá · Central · Paraguay
+
+#DPRO #InversionInmobiliaria #ObraEnProgreso #ConstruirEnParaguay #Capiatá #Paraguay
