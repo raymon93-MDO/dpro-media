@@ -1,10 +1,54 @@
-{"tomas":[
- {"clip":"renders/clips/tajy_clip_interior.mp4","desde":0.0,"dur":2.0,"texto":"¿Te imaginás vivir acá?","chico":"Casa Tajy 120 · proyecto DPRO"},
- {"img":"renders/info/tajy_etapa1.jpg","dur":1.3,"texto":"Así se construye","chico":"1 · Cimientos"},
- {"img":"renders/info/tajy_etapa2.jpg","dur":1.3,"texto":"Así se construye","chico":"2 · Estructura"},
- {"clip":"renders/clips/tajy_clip_obra.mp4","desde":0.0,"dur":1.5,"texto":"Así se construye","chico":"3 · Muros y techo"},
- {"img":"renders/info/tajy_etapa4.jpg","dur":1.3,"texto":"Así se construye","chico":"4 · Terminaciones"},
- {"img":"renders/tajy120_dormitorio.jpg","dur":1.6,"texto":"3 dormitorios arriba","chico":"Estar y cocina abajo","zoom":0.0012},
- {"clip":"renders/clips/tajy_clip_fachada2.mp4","desde":0.0,"dur":4.4,"texto":"Y así queda","chico":"120 m² en 2 plantas"}],
- "cierre":{"pregunta":"¿Qué etapa te gustaría ver más?","accion":"Comentá 1, 2, 3 o 4"},
- "leyenda":"Render ilustrativo · Proyecto DPRO"}
+{
+ "tomas": [
+  {
+   "clip": "renders/clips/tajy_clip_interior.mp4",
+   "desde": 0.0,
+   "dur": 2.0,
+   "texto": "¿Te imaginás vivir acá?",
+   "chico": "Casa Tajy 120 · proyecto DPRO"
+  },
+  {
+   "img": "renders/info/tajy_etapa1.jpg",
+   "dur": 1.3,
+   "texto": "Así se construye",
+   "chico": "1 · Cimientos"
+  },
+  {
+   "img": "renders/info/tajy_etapa2.jpg",
+   "dur": 1.3,
+   "texto": "Así se construye",
+   "chico": "2 · Estructura"
+  },
+  {
+   "dur": 1.4,
+   "texto": "Así se construye",
+   "chico": "3 · Muros y techo",
+   "img": "renders/info/tajy_etapa3.jpg"
+  },
+  {
+   "img": "renders/info/tajy_etapa4.jpg",
+   "dur": 1.3,
+   "texto": "Así se construye",
+   "chico": "4 · Terminaciones"
+  },
+  {
+   "img": "renders/tajy120_dormitorio.jpg",
+   "dur": 1.6,
+   "texto": "3 dormitorios arriba",
+   "chico": "Estar y cocina abajo",
+   "zoom": 0.0012
+  },
+  {
+   "clip": "renders/clips/tajy_clip_fachada2.mp4",
+   "desde": 0.0,
+   "dur": 4.4,
+   "texto": "Y así queda",
+   "chico": "120 m² en 2 plantas"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Qué etapa te gustaría ver más?",
+  "accion": "Comentá 1, 2, 3 o 4"
+ },
+ "leyenda": "Render ilustrativo · Proyecto DPRO"
+}
