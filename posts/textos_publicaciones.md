@@ -414,3 +414,27 @@ Render ilustrativo · proyecto DPRO
 📍 Capiatá · Central · Paraguay
 
 #DPRO #InversionInmobiliaria #ObraEnProgreso #ConstruirEnParaguay #Capiatá #Paraguay
+
+## Novedades · ¿Tus ventanales aguantan el temporal? (16/12/2026)
+
+Carpeta: `posts/2026-12-16-vidrios-temporales/` (vidrios_1.jpg a vidrios_3.jpg)
+
+¿Tus ventanales aguantan el temporal? 🌩️
+
+Esta semana InfoNegocios habló con un especialista en vidrios y aberturas sobre qué tan seguros son los vidrios templados ante tormentas. La conclusión: no depende solo del vidrio.
+
+🔹 El laminado templado es el más seguro; el templado común se rompe en trozos chicos.
+🔹 La silicona sola no alcanza: el perfil tiene que sujetar bien el paño.
+🔹 Calces plásticos, no de madera (se hinchan y el vidrio baja).
+🔹 Aire al máximo con mucho calor afuera puede rajar un vidrio.
+
+Antes del próximo temporal: limpiá los rieles, revisá sellos y burletes y, si vas a construir, definí vidrios y carpintería desde el plano.
+
+¿Tenés ventanales grandes en casa? ¿Alguna vez te entró agua por una abertura? Comentá 👇
+Guardalo para revisar tus aberturas.
+
+Fuente: InfoNegocios, InfoConstrucción (10/12/2026). Render ilustrativo.
+
+📐 Escribí PLANO por WhatsApp y definimos las aberturas de tu casa desde el plano.
+
+#ConstrucciónParaguay #Capiatá #CentralPY #Temporales #Aberturas #ObraNueva #DPRO

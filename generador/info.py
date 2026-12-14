@@ -683,7 +683,36 @@ POSTS_TAJY = [
 ]
 
 
-POSTS = {"sector":[sector_1, sector_2, sector_3], "tormentas": [clima_1, clima_2, clima_3],
+# ---------------- Semana 14–18/12/2026: vidrios y temporales (novedades) ----------------
+SRC_VID = "Fuente: InfoNegocios, InfoConstrucción (10/12/2026)"
+F_VID = "y definimos las aberturas desde el plano"
+
+
+def vid_1():
+    return photo_cover(os.path.join(os.path.dirname(PHOTOS), "tajy120_interior.jpg"), 1, 3, "NOVEDADES DEL SECTOR",
+                       "ABERTURAS · TEMPORALES · DICIEMBRE 2026", "¿Tus ventanales", "aguantan el temporal?",
+                       "Lo que importa además del vidrio, según un especialista", SRC_VID,
+                       legend="Render ilustrativo · Casa Tajy 120")
+
+
+def vid_2():
+    s = _tips(2, "LO QUE DICE EL ESPECIALISTA", "No es solo el vidrio", [
+        ("El tipo de vidrio", "El laminado templado es el más seguro; el templado se rompe en trozos chicos."),
+        ("Fijación y sellado", "La silicona sola no alcanza: el perfil tiene que sujetar bien el paño."),
+        ("Calces plásticos", "Los de madera se hinchan, se pudren y el vidrio baja."),
+        ("Cambios de temperatura", "Aire al máximo con mucho calor afuera puede rajar un vidrio.")], F_VID, y=310, step=200)
+    return s.replace("</svg>", source(SRC_VID) + "</svg>")
+
+
+def vid_3():
+    return _tips(3, "PARA TU CASA", "Antes del próximo temporal", [
+        ("Limpiá los rieles", "Tornillos o restos debajo del vidrio generan puntos de presión."),
+        ("Revisá sellos y burletes", "Si entra agua o el paño se mueve, llamá a un técnico."),
+        ("En obra nueva, desde el plano", "Vidrio y carpintería se eligen en el cómputo, no a último momento.")],
+        F_VID, y=360, step=230)
+
+
+POSTS = {"vidrios": [vid_1, vid_2, vid_3], "sector":[sector_1, sector_2, sector_3], "tormentas": [clima_1, clima_2, clima_3],
          "plano": [plano_1, plano_2, plano_3], "etapas": [etapas_1, etapas_2, etapas_3],
          "deuda": [deuda_1, deuda_2, deuda_3], "salon": [salon_1, salon_2, salon_3],
          "plantas": [plantas_1, plantas_2, plantas_3], "renta": [renta_1, renta_2, renta_3],
