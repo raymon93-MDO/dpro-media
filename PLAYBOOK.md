@@ -51,6 +51,7 @@ Verificar con `curl` que devuelva 200 e `image/jpeg` antes de publicar.
 ## Decisión de Inge (14/12/2026): sin leyenda "ilustrativo"
 
 - **Desde el 14/12, las publicaciones nuevas van sin "Render ilustrativo" / "Imagen ilustrativa"** (láminas, historias, Reels y textos). Esta regla reemplaza a las anteriores que pedían la leyenda. Los generadores ya no la agregan (`info.py`, `slides4.py`, `stories.py`, `reel*.py`). Lo que ya estaba programado en Meta Business Suite antes del 14/12 sale como estaba.
+- Series "Así se construye" (etapas de obra): llevan la leyenda "Proyecto DPRO" para que no se lean como una obra real en curso (Inge, OK 14/12). Historias: pie por defecto "Proyecto DPRO".
 - Siguen vigentes estas reglas: nada de fotos ni textos de terceros, nada de precios inventados y nada se publica sin el OK de Inge.
 
 ## Decisiones de Inge (9/12/2026)

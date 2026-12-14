@@ -664,7 +664,7 @@ def dic_3():
         ("Guardá este post", "Repasalo cuando arranques tu obra.")], F_DIC, y=360, step=230)
 
 
-def _tajy(n, img, label, t1, t2, sub, legend="", cta="Deslizá →"):
+def _tajy(n, img, label, t1, t2, sub, legend="Proyecto DPRO", cta="Deslizá →"):
     return photo_cover(_ph(img) if "/" not in img else img, n, 5, "ASÍ SE CONSTRUYE", label, t1, t2, sub,
                        legend=legend, cta=cta)
 
