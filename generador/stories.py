@@ -85,7 +85,7 @@ def story_respuesta(vf, afirmacion, explicacion):
                + foot("Escribí PLANO por WhatsApp"))
 
 
-def story_photo(img, kicker, titulo, texto, pie="Imagen ilustrativa · Proyecto DPRO", cta="Escribí PLANO por WhatsApp"):
+def story_photo(img, kicker, titulo, texto, pie="Proyecto DPRO", cta="Escribí PLANO por WhatsApp"):
     """Historia con foto de Gemini a sangre completa y texto mínimo sobre degradés."""
     from slides4 import LOGO_W
     b = b64_cover(img, W, H, focus=0.5)

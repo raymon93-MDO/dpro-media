@@ -546,7 +546,7 @@ PHOTOS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))
 
 
 def photo_cover(img, n, total, kicker, label, t1, t2, sub, src=None, foot="y te asesoramos para tu obra",
-                legend="Imagen ilustrativa", cta="Deslizá →"):
+                legend="", cta="Deslizá →"):
     """Portada oscura con foto fotorrealista arriba (mismo estilo que los carruseles de modelos)."""
     from slides4 import b64_cover, LOGO_W
     IH = 960
@@ -567,7 +567,8 @@ def photo_cover(img, n, total, kicker, label, t1, t2, sub, src=None, foot="y te 
     if src:
         o.append(T(72, 1262, src, 16, 400, "#AEB8C2"))
     o.append(f'<line x1="72" y1="1282" x2="{W-72}" y2="1282" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1"/>')
-    o.append(T(72, 1322, legend, 16, 400, "#AEB8C2"))
+    if legend:
+        o.append(T(72, 1322, legend, 16, 400, "#AEB8C2"))
     o.append(T(W - 72, 1322, cta, 20, 600, ORANGE, "end"))
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{"".join(o)}</svg>'
 
@@ -663,7 +664,7 @@ def dic_3():
         ("Guardá este post", "Repasalo cuando arranques tu obra.")], F_DIC, y=360, step=230)
 
 
-def _tajy(n, img, label, t1, t2, sub, legend="Imagen ilustrativa · etapa de obra", cta="Deslizá →"):
+def _tajy(n, img, label, t1, t2, sub, legend="", cta="Deslizá →"):
     return photo_cover(_ph(img) if "/" not in img else img, n, 5, "ASÍ SE CONSTRUYE", label, t1, t2, sub,
                        legend=legend, cta=cta)
 
@@ -691,8 +692,7 @@ F_VID = "y definimos las aberturas desde el plano"
 def vid_1():
     return photo_cover(os.path.join(os.path.dirname(PHOTOS), "tajy120_interior.jpg"), 1, 3, "NOVEDADES DEL SECTOR",
                        "ABERTURAS · TEMPORALES · DICIEMBRE 2026", "¿Tus ventanales", "aguantan el temporal?",
-                       "Lo que importa además del vidrio, según un especialista", SRC_VID,
-                       legend="Render ilustrativo · Casa Tajy 120")
+                       "Lo que importa además del vidrio, según un especialista", SRC_VID)
 
 
 def vid_2():

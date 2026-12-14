@@ -5,7 +5,7 @@ Uso: python3 generador/reel_envolvente.py guion.json salida.mp4
 guion.json = {
   "tomas": [{"clip": "a.mp4", "desde": 0.0, "dur": 4.0, "texto": "¿Te imaginás vivir acá?", "chico": ""}, ...],
   "cierre": {"pregunta": "¿Dormitorio arriba o abajo?", "accion": "Comentá 1 o 2"},
-  "leyenda": "Render ilustrativo · Proyecto DPRO"
+  "leyenda": "Proyecto DPRO"
 }
 La última toma lleva el cierre encima durante sus últimos 2,2 s.
 """
@@ -103,7 +103,7 @@ def main(guion_path, out):
     total = off + tomas[-1]["dur"]
     n = len(tomas)
     # capas de texto
-    png(base(g.get("leyenda", "Render ilustrativo · Proyecto DPRO")), f"{d}/base.png")
+    png(base(g.get("leyenda", "Proyecto DPRO")), f"{d}/base.png")
     png(cierre(g["cierre"]["pregunta"], g["cierre"]["accion"]), f"{d}/cierre.png")
     layers = [f"{d}/base.png", f"{d}/cierre.png"]
     for i, t in enumerate(tomas):

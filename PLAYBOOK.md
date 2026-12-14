@@ -48,6 +48,11 @@ Verificar con `curl` que devuelva 200 e `image/jpeg` antes de publicar.
 - Semana 16–20/11 (aprobada y programada). Semana 23–27/11: lunes "Cómo leer un plano" y viernes "Casa por etapas" aprobados y programados como prueba (Chapa decide después si sigue el formato educativo); el miércoles 25 va con novedades frescas. Antes: Quinta Lapacho (`posts/2026-11-16-quinta-lapacho/`), Novedades BCP (`posts/2026-11-18-novedades-construccion/`), Tormentas (`posts/2026-11-20-casa-tormentas/`). `posts/proximos/` quedó vacío: los 4 modelos ya tienen carrusel. Láminas informativas: `python3 generador/info.py <sector|tormentas> <salida>`.
 - Textos de los modelos: `posts/textos_publicaciones.md`.
 
+## Decisión de Inge (14/12/2026): sin leyenda "ilustrativo"
+
+- **Desde el 14/12, las publicaciones nuevas van sin "Render ilustrativo" / "Imagen ilustrativa"** (láminas, historias, Reels y textos). Esta regla reemplaza a las anteriores que pedían la leyenda. Los generadores ya no la agregan (`info.py`, `slides4.py`, `stories.py`, `reel*.py`). Lo que ya estaba programado en Meta Business Suite antes del 14/12 sale como estaba.
+- Siguen vigentes estas reglas: nada de fotos ni textos de terceros, nada de precios inventados y nada se publica sin el OK de Inge.
+
 ## Decisiones de Inge (9/12/2026)
 
 - **Publicación: pasar a Meta Business Suite (gratis)** en lugar de Windsor (Windsor está en prueba, sin plan pago). Se programa desde el navegador de la compu de Inge; Meta publica sola a la hora fijada. Lo ya programado por Windsor (9/12 y 11/12) sale como estaba. Historias de la serie Tajy (9–12/12): Inge confirmó el 9/12 "publicá igual" por Windsor. Windsor se sigue usando para leer métricas mientras dure la prueba.

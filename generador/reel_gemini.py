@@ -29,7 +29,7 @@ def main(c1, c2, kicker, titulo, bajada, out):
             '<stop offset="0.35" stop-color="#F5F3EF" stop-opacity="0.93"/><stop offset="1" stop-color="#F5F3EF" stop-opacity="0.97"/></linearGradient></defs>')
     # leyenda permanente
     png(svg(defs + f'<rect y="1640" width="{W}" height="280" fill="url(#b)"/>'
-            + T(72, 1840, "Render ilustrativo · diseño original DPRO", 26, 500, "#FFFFFF")), f"{d}/ley.png")
+            + T(72, 1840, "Diseño original DPRO", 26, 500, "#FFFFFF")), f"{d}/ley.png")
     # portada (primeros segundos)
     png(svg(defs + f'<rect width="{W}" height="720" fill="url(#g)"/>' + logo(72, 140, 84)
             + T(72, 340, kicker, 24, 600, ORANGE, ls=6) + T(66, 450, titulo, 96, 300, INK)
@@ -39,7 +39,7 @@ def main(c1, c2, kicker, titulo, bajada, out):
             + T(W / 2, 1420, "¿La querés en tu terreno?", 52, 300, INK, "middle")
             + T(W / 2, 1530, "Escribí PLANO", 84, 500, ORANGE, "middle")
             + T(W / 2, 1605, "por WhatsApp", 42, 300, INK, "middle")
-            + T(W / 2, 1720, "Render ilustrativo · Capiatá · Central · Paraguay", 26, 400, MUTED, "middle")), f"{d}/end.png")
+            + T(W / 2, 1720, "Capiatá · Central · Paraguay", 26, 400, MUTED, "middle")), f"{d}/end.png")
     single = c2 in ("-", "")
     if single:  # un solo clip de Gemini (p. ej. si se agotó el cupo de videos)
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", c1],

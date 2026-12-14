@@ -27,7 +27,7 @@ def main(render, planta, ficha, kicker, t1, t2, bajada, out):
             f'<rect width="{W}" height="760" fill="url(#g)"/><rect y="1620" width="{W}" height="300" fill="url(#b)"/>')
     png(svg(grad + logo(72, 150, 84) + T(72, 360, kicker, 24, 600, ORANGE, ls=6)
             + T(66, 470, t1, 96, 300, INK) + T(66, 575, t2, 96, 300, INK) + T(72, 640, bajada, 30, 400, MUTED)
-            + T(72, 1830, "Render ilustrativo · diseño original DPRO", 26, 500, "#FFFFFF")), f"{d}/ov1.png")
+            + T(72, 1830, "Diseño original DPRO", 26, 500, "#FFFFFF")), f"{d}/ov1.png")
     png(svg("", BG), f"{d}/bg2.png")
     png(svg("", BG), f"{d}/bg3.png")
     png(svg(logo(390, 560, 300) + T(W / 2, 1040, "¿La querés en tu terreno?", 56, 300, INK, "middle")

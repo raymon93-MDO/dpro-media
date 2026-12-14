@@ -433,7 +433,7 @@ Antes del próximo temporal: limpiá los rieles, revisá sellos y burletes y, si
 ¿Tenés ventanales grandes en casa? ¿Alguna vez te entró agua por una abertura? Comentá 👇
 Guardalo para revisar tus aberturas.
 
-Fuente: InfoNegocios, InfoConstrucción (10/12/2026). Render ilustrativo.
+Fuente: InfoNegocios, InfoConstrucción (10/12/2026).
 
 📐 Escribí PLANO por WhatsApp y definimos las aberturas de tu casa desde el plano.
 

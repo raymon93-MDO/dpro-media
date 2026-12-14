@@ -51,7 +51,7 @@ def render_cover(m, render_path, total):
         o.append(T(x, 1226, v, 40, 300, "#FFFFFF"))
         o.append(T(x, 1254, lab.upper(), 13, 600, "#AEB8C2", ls=2))
     o.append(f'<line x1="72" y1="1280" x2="{W-72}" y2="1280" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>')
-    o.append(T(72, 1320, "Render ilustrativo · Diseño original DPRO", 17, 400, "#D8D3CA"))
+    o.append(T(72, 1320, "Diseño original DPRO", 17, 400, "#D8D3CA"))
     o.append(T(W - 72, 1320, "Deslizá →", 20, 600, s3.ORANGE, "end"))
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{"".join(o)}</svg>'
 
